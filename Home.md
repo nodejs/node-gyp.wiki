@@ -1,7 +1,3 @@
-Welcome to the node-gyp wiki!
+**node-gyp documentation has moved!**
 
- * [["binding.gyp" files out in the wild]]
- * [[Linking to OpenSSL]]
- * [[Common Issues]]
- * [[Updating npm's bundled node-gyp]]
- * [[Error: "pre" versions of node cannot be installed]]
+Please see https://github.com/nodejs/node-gyp/tree/master/docs for the current documentation for node-gyp
